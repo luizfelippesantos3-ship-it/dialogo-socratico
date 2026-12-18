@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Diálogo socrático</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icone-192.png">
+<link rel="apple-touch-icon" href="icone-180.png">
+<meta name="apple-mobile-web-app-title" content="Sócrates">
+<meta name="theme-color" content="#173a6b">
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:#173a6b;color:#fff;font:18px/1.5 system-ui,sans-serif;text-align:center;padding:24px;box-sizing:border-box}
+img{width:120px;height:120px;border-radius:28px;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+h1{font-size:30px;margin:18px 0 6px}
+a{display:inline-block;margin-top:18px;background:#f2b134;color:#14202e;font-weight:700;text-decoration:none;padding:16px 28px;border-radius:14px;font-size:20px}
+p{max-width:340px;margin:10px auto 0;color:#d6e2f2}
+</style>
+</head>
+<body>
+<main>
+<img src="icone-512.png" alt="">
+<h1>Diálogo socrático</h1>
+<a id="abrir" href="https://claude.ai/artifact/1htv1ytuVJjndQfYn3mQdD">Abrir o diálogo</a>
+<p id="dica">Para ter o ícone na tela do celular: no Chrome, toque nos três pontinhos e escolha "Adicionar à tela inicial" ou "Instalar app". No iPhone, use Compartilhar e depois "Adicionar à Tela de Início".</p>
+</main>
+<script>
+var app=/[?&]app=1/.test(location.search)||navigator.standalone===true;
+if(app){document.getElementById('dica').textContent='Abrindo…';location.replace(document.getElementById('abrir').href)}
+</script>
+</body>
+</html>
